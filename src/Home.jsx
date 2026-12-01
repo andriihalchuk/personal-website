@@ -21,6 +21,14 @@ const PROJECTS = [
   },
   {
     id: 2,
+    title: "ChalkBot",
+    description: "A real-time AI bouldering coach.",
+    img: "/personal-website/chalkbot.png",
+    stack: "Python, Kokoro TTS, GeminiAPI, Claude",
+    link: "https://github.com/Amrovv/ChalkBot"
+  },
+  {
+    id: 3,
     title: "LambdaGPT",
     description: "A command-line chatbot that supports natural input parsing.",
     img: "/personal-website/lgpt.png",
@@ -28,7 +36,7 @@ const PROJECTS = [
     link: "https://github.com/andriihalchuk/lambda-gpt"
   },
   {
-    id: 3,
+    id: 4,
     title: "Coming Soon",
     description: "Another awesome project.",
     img: "https://via.placeholder.com/400x200",
@@ -39,15 +47,19 @@ const PROJECTS = [
 const SKILLS_DATA = [
   {
     category: "Languages",
-    items: ["Python", "Java", "Haskell", "JavaScript", "SQL", "HTML5", "CSS3"]
+    items: ["Python", "Java", "JavaScript", "Haskell", "SQL", "C", "HTML/CSS", "Bash"]
   },
   {
     category: "Frameworks & Libraries",
-    items: ["React", "Tailwind CSS", "Chart.js", "Jinja2", "jQuery"]
+    items: ["React", "Tailwind CSS", "Chart.js", "Jinja2"]
   },
   {
     category: "Tools & Software",
-    items: ["Git", "Linux (CLI)", "SQLite", "Vite", "PyInstaller", "VS Code", "Replit"]
+    items: ["Git", "Github", "Linux (CLI)", "SQLite", "PostgreSQL", "Vite", "PyInstaller"]
+  },
+  {
+    category: "AIs & APIs",
+    items: ["GeminiAPI", "Claude", "Kokoro TTS", "Open Meteo API"]
   }
 ];
 
@@ -178,28 +190,10 @@ export default function Home({ isDarkMode, setIsDarkMode }) {
         className={`flex-grow p-10 flex flex-col items-center justify-center gap-25 text-4xl ${isDarkMode ? 'text-blue-200' : 'text-blue-950'
           }`}
       >
-        <section className="max-w-4xl w-full scroll-mt-24" id="general">
-          <h1 className="text-center mb-6 font-bold">Andrii Halchuk</h1>
+        <section className="max-w-5xl w-full scroll-mt-24" id="general">
           <p className="leading-relaxed text-center text-3xl">
-            <b>Education:</b> Computer Science @ University of Warwick '28
+            Hello, I'm Andrii, second year CS student at the university of Warwick. 
           </p>
-          <p className="leading-relaxed text-center text-3xl">
-            <b>Interests:</b> Backend / Fullstack Development
-          </p>
-          <div className="flex justify-center mt-8">
-            <a 
-              className={`px-4 py-2 text-3xl rounded-xl shadow-lg transition-colors duration-300 ${
-                isDarkMode 
-                  ? 'bg-blue-600 hover:bg-blue-500 text-white' 
-                  : 'bg-blue-500 hover:bg-blue-600 text-white'
-              }`} 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              href="Andrii_Halchuk_CV.pdf"
-            >
-              My Resume
-            </a>
-          </div>
         </section>
 
         <section className="max-w-6xl w-full scroll-mt-24 px-4" id="skills">
@@ -210,7 +204,7 @@ export default function Home({ isDarkMode, setIsDarkMode }) {
               <div 
                 key={index} 
                 // rounded-lg matches project cards
-                className={`p-4 rounded-lg shadow-sm border grid grid-cols-1 md:grid-cols-[360px_1fr] gap-6 md:gap-12 items-center ${
+                className={`p-4 rounded-lg shadow-sm border grid grid-cols-1 md:grid-cols-[360px_1fr] gap-5 md:gap-12 items-center ${
                   isDarkMode 
                     ? 'bg-slate-700/50 border-slate-600' 
                     : 'bg-blue-50/60 border-blue-200'
